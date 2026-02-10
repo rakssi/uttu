@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>happy valentine's day mero pookie❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            /* Heart patterned background */
+            background-color: #ffc0cb;
+            background-image: 
+                radial-gradient(#fff0c9 15%, transparent 16%), 
+                radial-gradient(#ffe0f0 15%, transparent 16%);
+            background-size: 60px 60px;
+            background-position: 0 0, 30px 30px;
+            font-family: 'Quicksand', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            position: relative;
+            display: inline-block;
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 48px;
+            color: #ff4f9a;
+            text-shadow: 2px 2px #fff;
+            margin-bottom: 20px;
+        }
+
+        .message {
+            font-size: 22px;
+            color: #6a4c93;
+            background-color: rgba(255,255,255,0.6);
+            display: block;
+            padding: 12px 20px;
+            border-radius: 20px;
+            margin: 10px auto;
+            max-width: 400px;
+            cursor: default;
+        }
+
+        .clickable {
+            cursor: pointer;
+            color: #ff1a75;
+            font-weight: bold;
+        }
+
+        #surprise {
+            display: none;
+            font-size: 20px;
+            color: #ff1a75;
+            margin: 15px auto 30px auto;
+        }
+
+        .love-note {
+            font-size: 20px;
+            color: #ff1a75;
+            background-color: rgba(255,255,255,0.7);
+            display: block;
+            padding: 20px;
+            border-radius: 20px;
+            max-width: 500px;
+            line-height: 1.5;
+            text-align: center;
+            position: relative;
+            margin: 40px auto;
+            z-index: 1;
+        }
+
+        .photos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 500px;
+            margin: 20px auto 0 auto;
+        }
+
+        .photos img {
+            width: 180px;
+            height: 180px;
+            border-radius: 20px;
+            object-fit: cover;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photos img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 105, 153, 0.7);
+        }
+
+        /* Floating hearts/bows/bubbles */
+        .floating {
+            position: absolute;
+            font-size: 24px;
+            animation: floatBack 10s linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes floatBack {
+            0% { transform: translateY(100%); rotate(0deg); }
+            100% { transform: translateY(-100%); rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>happy valentine's day mero pookie❤️</h1>
+
+    <div class="message">you're literally my fave person ever🍜</div>
+    <div class="message">i rlly hope u like what I made even tho its not a lot😡🫵🏻</div>
+    <div class="message clickable" onclick="showSurprise()">hehehaha click for a surprise aswell😋</div>
+
+    <p id="surprise">all these ppl think love’s for show but id die for u in secret:33</p>
+
+    <div class="love-note">
+        i want u to know that in times of happiness n sorrows, health n sickness, wealth n in want i'm always here for u 
+        and this isn’t a wedding vow rn but it will be if u promise to behave😡😡🫵🏻 AND NOT BREAK THE PROMISE BTW🤨 
+        and yes mero baby i acc love you sooo muchhh and i rlly hope you’ll have my babies🥺 not hope, this is a demand! OKAY? 
+        okay since ion want ur consent and u can’t call the police bc ill lock u up in my basement with some other kids😈 I LOVE YOU😡❤️
+    </div>
+
+    <div class="photos">
+        <img src="us.jpg" alt="photo1">
+        <img src="us1.jpg" alt="photo2">
+        <img src="us2.jpg" alt="photo3">
+        <img src="us3.jpg" alt="photo4">
+    </div>
+
+    <div id="background"></div>
+</div>
+
+<script>
+    function showSurprise() {
+        document.getElementById("surprise").style.display = "block";
+    }
+
+    // Floating hearts only inside container
+    const symbols = ["❤️","💖","💕","💗","🎀","🎁","🫧","💞"];
+    const container = document.querySelector(".container");
+
+    for (let i = 0; i < 50; i++) {
+        const span = document.createElement("span");
+        span.className = "floating";
+        span.innerText = "❤️"; // use hearts only
+        span.style.left = Math.random() * (container.offsetWidth - 30) + "px";
+        span.style.top = Math.random() * (container.offsetHeight - 30) + "px";
+        span.style.fontSize = (20 + Math.random()*25) + "px";
+        span.style.animationDuration = (5 + Math.random()*10) + "s";
+        container.appendChild(span);
+    }
+</script>
+
+</body>
+</html>
